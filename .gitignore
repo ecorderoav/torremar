@@ -1,0 +1,9 @@
+# Torremar
+test/*.png
+tools/pz*.json
+tools/dbg*.js
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
